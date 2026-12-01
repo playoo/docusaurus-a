@@ -856,8 +856,15 @@ const Moments = () => {
     images: [],
     likes: [],
     comments: []
+},
+{
+    id: 102,
+    time: '2026年12月1日10:46',
+    content: '👍靠谱，比能力重要！',
+    images: [],
+    likes: [],
+    comments: []
 }
-
 	  
   ];
 
