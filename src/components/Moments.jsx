@@ -872,7 +872,7 @@ const Moments = () => {
     images: [],
     likes: [],
     comments: []
-	},
+},
 {
     id: 104,
     time: '2026年12月29日13:54',
