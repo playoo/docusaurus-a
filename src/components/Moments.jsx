@@ -872,7 +872,15 @@ const Moments = () => {
     images: [],
     likes: [],
     comments: []
-	}  
+	},
+{
+    id: 104,
+    time: '2026年12月29日13:54',
+    content: '😊今天全屋踢脚线搞定了！',
+    images: [],
+    likes: [],
+    comments: []
+}  
   ];
 
   // 图片九宫格
